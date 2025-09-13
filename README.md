@@ -162,7 +162,7 @@ I'm always interested in discussing new opportunities, innovative projects, or t
 - 📧 **Email:** [b.ravindhar2006@gmail.com](mailto:b.ravindhar2006@gmail.com)
 - 💼 **LinkedIn:** [Bardhavar Ravindhar](https://www.linkedin.com/in/bardhavar-ravindhar-80a98618b/)
 - 📱 **Phone:** +91-6283876459
-- 💻 **Location:** Delhi/NCR, India
+- 💻 **Location:** Hyderabad, India
 
 ---
 
